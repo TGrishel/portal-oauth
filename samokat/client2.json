@@ -1,0 +1,22 @@
+{
+  "client_id": "https://tgrishel.github.io/portal-oauth/samokat/client2.json",
+  "client_uri": "https://github.com/TGrishel/portal-oauth",
+  "application_type": "native",
+  "redirect_uris": [
+    "http://127.0.0.1/callback",
+    "http://localhost/callback"
+  ],
+  "token_endpoint_auth_method": "none",
+  "token_endpoint_auth_methods_supported": [
+    "none"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "client_name": "Портал 2.0",
+  "logo_uri": "https://tgrishel.github.io/portal-oauth/samokat/logo.png"
+}
